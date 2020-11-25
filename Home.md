@@ -1,7 +1,7 @@
 # Shutdown-Helper Wiki
 ## Table of contents
 ### GNU/Linux
-* Installing
+* [Installing](https://github.com/wackyblackie/python-shutdown-helper/wiki/GNU-Linux:-Installing)
 * Updating
 * Removing
 * Removing/Purging
